@@ -9,7 +9,7 @@ require (
 
 require (
 	charm.land/log/v2 v2.0.1
-	github.com/IBM/infra-go-sdk v0.0.0-20261112042819-17289632e3fc
+	github.com/IBM/infra-go-sdk v0.0.0-20261209072640-a6837e662469
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	go.yaml.in/yaml/v3 v3.0.4
