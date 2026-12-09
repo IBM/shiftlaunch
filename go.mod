@@ -12,7 +12,7 @@ require (
 	github.com/IBM/infra-go-sdk v0.0.0-20261112042819-17289632e3fc
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
-	go.yaml.in/yaml/v3 v3.0.4
+	go.yaml.in/yaml/v3 v3.0.6
 	go.yaml.in/yaml/v4 v4.0.0
 )
 
