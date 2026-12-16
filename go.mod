@@ -12,8 +12,7 @@ require (
 	github.com/IBM/infra-go-sdk v0.0.0-20261112042819-17289632e3fc
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
-	go.yaml.in/yaml/v3 v3.0.4
-	go.yaml.in/yaml/v4 v4.0.0
+	go.yaml.in/yaml/v3 v3.0.6
 )
 
 require (
@@ -49,11 +48,11 @@ require (
 	github.com/beevik/etree v1.8.1 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/containerd/console v1.0.5 // indirect
-	github.com/lithammer/fuzzysearch v1.1.8 // indirect
-	github.com/mattn/go-runewidth v0.0.31 // indirect
-	github.com/pterm/pterm v0.12.84
+	github.com/lithammer/fuzzysearch v1.1.9 // indirect
+	github.com/mattn/go-runewidth v0.0.32 // indirect
+	github.com/pterm/pterm v0.12.85
 	github.com/xo/terminfo v1.3.1 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/term v0.48.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
